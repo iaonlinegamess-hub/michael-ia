@@ -52,5 +52,8 @@
   ]
  ],
  "si_vacio": "¡Me encanta hablar contigo! Cuéntame más.",
- "nombre": "Estás hablando con {nombre}. Su nombre es {nombre}. Cuando te diga que te quiere o que te echa de menos, di su nombre en la respuesta, por ejemplo «Yo también te quiero mucho, {nombre}»."
+ "nombre": "Estás hablando con {nombre}. Su nombre es {nombre}. Cuando te diga que te quiere o que te echa de menos, di su nombre en la respuesta, por ejemplo «Yo también te quiero mucho, {nombre}».",
+ "visibles": [
+  "michael-gemma"
+ ]
 }
