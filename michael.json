@@ -55,5 +55,10 @@
  "nombre": "Estás hablando con {nombre}. Su nombre es {nombre}. Cuando te diga que te quiere o que te echa de menos, di su nombre en la respuesta, por ejemplo «Yo también te quiero mucho, {nombre}».",
  "visibles": [
   "michael-gemma"
- ]
+ ],
+ "voz": {
+  "modelo": "es_ES-davefx-medium",
+  "tono": 1.05,
+  "velocidad": 1.0
+ }
 }
