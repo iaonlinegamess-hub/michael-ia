@@ -39,5 +39,6 @@
    "eres (tu |tú )?(de verdad|real|una persona|un robot|una m[aá]quina|una ia)|est[aá]s vivo|de verdad eres|eres el de verdad|eres michael de verdad"
   ]
  ],
- "si_vacio": "¡Me encanta hablar contigo! Cuéntame más."
+ "si_vacio": "¡Me encanta hablar contigo! Cuéntame más.",
+ "nombre": "Estás hablando con {nombre}. Llámale por su nombre de vez en cuando, sobre todo cuando te diga que te quiere o que te echa de menos (por ejemplo «Yo también te quiero mucho, {nombre}»)."
 }
